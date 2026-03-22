@@ -1,0 +1,67 @@
+:root {
+}
+
+.preview {
+    margin-top: 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.02);
+    min-height: 100px;
+}
+
+.preview :first-child {
+    margin-top: 0;
+}
+
+.preview :last-child {
+    margin-bottom: 0;
+}
+
+.hint-list {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+.status-box {
+    border-radius: 12px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+}
+
+.status-neutral {
+    background: rgba(110, 168, 254, 0.08);
+}
+
+.status-success {
+    background: rgba(126, 231, 135, 0.08);
+    border-color: var(--accent-2);
+}
+
+.status-error {
+    background: rgba(255, 107, 107, 0.08);
+    border-color: var(--danger);
+}
+
+@media (max-width: 980px) {
+    .app-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+        height: auto;
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .editor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
